@@ -15,7 +15,7 @@ import com.google.android.material.bottomnavigation.BottomNavigationView
 import com.google.android.material.navigation.NavigationBarView
 
 @SuppressLint("PrivateResource") // We want to use variables from material design for default values
-class TabsHostAppearanceApplicator(
+class TabsAppearanceApplicator(
     private val context: ContextThemeWrapper,
     private val bottomNavigationView: BottomNavigationView,
 ) {

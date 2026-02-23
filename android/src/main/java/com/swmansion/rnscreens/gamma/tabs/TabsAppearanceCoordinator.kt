@@ -6,12 +6,12 @@ import androidx.appcompat.view.ContextThemeWrapper
 import androidx.core.view.size
 import com.google.android.material.bottomnavigation.BottomNavigationView
 
-class TabsHostAppearanceCoordinator(
+class TabsAppearanceCoordinator(
     context: ContextThemeWrapper,
     private val bottomNavigationView: BottomNavigationView,
     private val tabsScreenFragments: MutableList<TabsScreenFragment>,
 ) {
-    private val appearanceApplicator = TabsHostAppearanceApplicator(context, bottomNavigationView)
+    private val appearanceApplicator = TabsAppearanceApplicator(context, bottomNavigationView)
 
     fun updateTabAppearance(tabsHost: TabsHost) {
         appearanceApplicator.updateSharedAppearance(tabsHost)
